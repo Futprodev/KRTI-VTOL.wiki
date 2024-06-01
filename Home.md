@@ -2,7 +2,7 @@
 ## Goals for MAY:
 1. Detection of orange object (bottom camera)
 2. Detection of dropping zone (bottom camera)
-3. Detection of bucket (front camera)
+3. Detection of bucket (bottom camera)
 4. Connection to raspberry pi
 
 ## Goals for JUNE:
