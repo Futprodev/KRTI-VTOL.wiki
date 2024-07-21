@@ -6,4 +6,9 @@
 4. Connection to raspberry pi
 
 ## Goals for JUNE:
-1. Initial Flight Test
+1. Initial Flight Test (successful RC)
+
+## Goals for July:
+1. Initial Autonomous Launch with Lidar
+2. Two Camera Computer Vision Test (Successful)
+3. Electromagnet Relay Test
